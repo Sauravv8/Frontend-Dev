@@ -1,0 +1,7 @@
+Prevent unnecessary re-renders in a large FlatList (React Native)
+
+To prevent unnecessary re-renders in a large FlatList, we optimize rendering by using techniques like React.memo for list items, useCallback for stable function references, keyExtractor for stable keys, getItemLayout for fixed height items, initialNumToRender and windowSize tuning, and avoiding inline functions or objects inside renderItem, so only changed items re-render instead of the whole list.
+
+What is the “Bridge” in React Native and why it matters for performance
+
+The Bridge in React Native is the communication layer that allows JavaScript code to talk to Native modules (Android/iOS) by sending serialized messages between the JS thread and Native thread, and it matters for performance because excessive communication over the bridge can cause latency, frame drops, and slow UI updates, which is why minimizing bridge calls and using newer architectures like JSI / Fabric / TurboModules improves performance.
